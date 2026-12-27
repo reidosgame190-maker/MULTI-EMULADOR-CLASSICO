@@ -1,5 +1,5 @@
 
-name: CLASSIC RED MULTI APK V2
+name: CLASSIC RED MULTI APK
 
 on:
   workflow_dispatch:
